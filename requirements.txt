@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+torch>=2.3
+mne>=1.6
+braindecode>=0.8
+pytest>=7

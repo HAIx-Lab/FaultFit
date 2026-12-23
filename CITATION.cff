@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "FaultFit: Fault-Aware Training for Gradient-Free Zero-Calibration Motor-Imagery Brain-Computer Interfaces"
+type: software
+authors:
+  - family-names: Turankar
+    given-names: Sankalp Sunil
+  - family-names: Meena
+    given-names: Yogesh Kumar
+version: 1.0.0
+date-released: 2026-12-22
+repository-code: "https://github.com/HAIx-Lab/FaultFit"

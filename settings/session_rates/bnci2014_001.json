@@ -1,0 +1,200 @@
+[
+ {
+  "subject": 1,
+  "session": 1,
+  "bad_frac": 0.09090909090909091,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 1,
+  "session": 2,
+  "bad_frac": 0.09090909090909091,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 2,
+  "session": 1,
+  "bad_frac": 0.09090909090909091,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 2,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.027777777777777776,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": -9.239238868193617
+ },
+ {
+  "subject": 3,
+  "session": 1,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": 0.8632375370611367
+ },
+ {
+  "subject": 3,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": 2.0156374717499026
+ },
+ {
+  "subject": 4,
+  "session": 1,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": -7.759469555972544
+ },
+ {
+  "subject": 4,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": 3.4706088429492494
+ },
+ {
+  "subject": 5,
+  "session": 1,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 5,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 6,
+  "session": 1,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 6,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": 3.4866393728122
+ },
+ {
+  "subject": 7,
+  "session": 1,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 7,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": -5.660378373804058
+ },
+ {
+  "subject": 8,
+  "session": 1,
+  "bad_frac": 0.045454545454545456,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 8,
+  "session": 2,
+  "bad_frac": 0.045454545454545456,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.0,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": null
+ },
+ {
+  "subject": 9,
+  "session": 1,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.034722222222222224,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": 0.16320061744212877
+ },
+ {
+  "subject": 9,
+  "session": 2,
+  "bad_frac": 0.0,
+  "eye_rate": null,
+  "muscle_rate": null,
+  "jump_rate": 0.006944444444444444,
+  "eye_snr_db": null,
+  "muscle_snr_db": null,
+  "jump_snr_db": 1.4730648984339183
+ }
+]

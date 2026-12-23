@@ -1,0 +1,17 @@
+[project]
+name = "faultfit"
+version = "1.0.0"
+description = "Fault-aware training for gradient-free zero-calibration motor-imagery BCIs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "torch>=2.3", "mne>=1.6", "braindecode>=0.8"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["faultfit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
